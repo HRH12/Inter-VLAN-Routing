@@ -11,6 +11,7 @@ A small company needs communication between three departments using VLANs. Confi
 - PC1 → VLAN 20 → Fa0/5-10
 - PC2 → VLAN 30 → Fa0/11-24
 - SW1 Fa0/4 ↔ R1 G0/0 (Trunk Link)
+<img width="1117" height="562" alt="layout-Inter-vlan" src="https://github.com/user-attachments/assets/c2d0be32-07bd-4809-841e-ce3d3aee5c3e" />
 
 ---
 
