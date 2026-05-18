@@ -15,18 +15,6 @@ A small company needs communication between three departments using VLANs. Confi
 ---
 
 ## Addressing Table
-
-| Device | Interface | IP Address | VLAN |
-|---|---|---|---|
-| PC0 | NIC | 192.168.10.5/24 | 10 |
-| PC1 | NIC | 192.168.20.5/24 | 20 |
-| PC2 | NIC | 192.168.30.5/24 | 30 |
-| R1 | G0/0.10 | 192.168.10.1/24 | 10 |
-| R1 | G0/0.20 | 192.168.20.1/24 | 20 |
-| R1 | G0/0.30 | 192.168.30.1/24 | 30 |
-| SW1 | VLAN 99 | 192.168.99.2/24 | 99 |
-
----
 <img width="810" height="522" alt="IP-VLAN" src="https://github.com/user-attachments/assets/800f1b5e-c1c5-43db-8e61-6686c00b598b" />
 
 
